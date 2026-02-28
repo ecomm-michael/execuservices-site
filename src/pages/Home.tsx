@@ -8,7 +8,7 @@ import inboxOrchestrator from '../assets/nb/2026-02-28-16-57-41-home-illus-inbox
 import protocolPipeline from '../assets/nb/2026-02-28-16-57-41-home-illus-protocol-pipeline-a.png';
 import systemsWeTouch from '../assets/nb/2026-02-28-16-57-41-home-illus-systems-we-touch-a.png';
 import costGraph from '../assets/nb/2026-02-28-16-57-41-home-illus-cost-graph-b.png';
-import emailbotHero from '../assets/nb/2026-02-28-17-08-06-home-real-emailbot-a.png';
+import emailbotHero from '../assets/nb/2026-02-28-17-08-06-home-real-emailbot-b.png';
 
 export default function Home() {
   return (
