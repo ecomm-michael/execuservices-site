@@ -3,6 +3,13 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, Terminal, Activity, ShieldCheck, Cpu, Clock, AlertTriangle, Briefcase, Zap, Search, PenTool, Rocket, Repeat, Lock, FileX } from 'lucide-react';
 import { Helmet } from 'react-helmet-async';
 
+import heroBg from '../assets/nb/2026-02-28-16-29-01-home-hero-a.png';
+import inboxOrchestrator from '../assets/nb/2026-02-28-16-57-41-home-illus-inbox-orchestrator-a.png';
+import protocolPipeline from '../assets/nb/2026-02-28-16-57-41-home-illus-protocol-pipeline-a.png';
+import systemsWeTouch from '../assets/nb/2026-02-28-16-57-41-home-illus-systems-we-touch-a.png';
+import costGraph from '../assets/nb/2026-02-28-16-57-41-home-illus-cost-graph-b.png';
+import emailbotHero from '../assets/nb/2026-02-28-17-08-06-home-real-emailbot-a.png';
+
 export default function Home() {
   return (
     <>
@@ -38,16 +45,24 @@ export default function Home() {
               </div>
               
               {/* Visual Readout */}
-              <div className="border border-slate-800 bg-slate-900 p-6 flex flex-col font-mono text-xs text-slate-500 shadow-2xl relative">
-                <div className="absolute top-0 right-0 p-2 text-cyan-500/50">
+              <div className="border border-slate-800 bg-slate-900 p-6 flex flex-col font-mono text-xs text-slate-500 shadow-2xl relative overflow-hidden">
+                <img
+                  src={heroBg}
+                  alt="Operations command center"
+                  className="absolute inset-0 w-full h-full object-cover opacity-25"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="absolute inset-0 bg-gradient-to-br from-slate-950/60 via-slate-950/40 to-slate-950/70" />
+                <div className="absolute top-0 right-0 p-2 text-cyan-500/50 z-10">
                   <Activity className="w-5 h-5" />
                 </div>
-                <div className="flex border-b border-slate-800 pb-2 mb-4 space-x-4">
+                <div className="flex border-b border-slate-800 pb-2 mb-4 space-x-4 relative z-10">
                   <span className="text-cyan-400">Terminal</span>
                   <span className="hover:text-slate-300 cursor-pointer">Case Studies</span>
                   <span className="hover:text-slate-300 cursor-pointer">Metrics</span>
                 </div>
-                <div className="space-y-3 opacity-80 decoration-slice">
+                <div className="space-y-3 opacity-80 decoration-slice relative z-10">
                   <p className="text-slate-400">[08:42] Manual data entry detected: <span className="text-red-400">Inefficient</span></p>
                   <p className="text-slate-400">[09:15] Extracting payload from 45 PDFs...</p>
                   <p><span className="text-emerald-400">[OK]</span> Core schemas mapped to CRM</p>
@@ -56,6 +71,66 @@ export default function Home() {
                   <p className="text-yellow-400">[WARN] Manual intervention rate dropping below 1%</p>
                   <p className="mt-4"><span className="text-cyan-400 animate-pulse shadow-[0_0_8px_rgba(34,211,238,0.8)]">_</span></p>
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* AI OPS IN MOTION */}
+        <section className="py-24 bg-slate-950 border-b border-slate-900 lg:px-8 px-6">
+          <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="border border-slate-800 bg-slate-900/60 p-6 shadow-2xl">
+              <div className="grid grid-cols-2 gap-2">
+                <div className="relative overflow-hidden border border-slate-700 bg-slate-950">
+                  <img
+                    src={emailbotHero}
+                    alt="AI email operator in motion"
+                    className="w-full h-full object-cover"
+                    loading="eager"
+                    decoding="async"
+                  />
+                </div>
+                <div className="relative overflow-hidden border border-slate-700 bg-slate-950">
+                  <img
+                    src={emailbotB}
+                    alt="AI email triage system"
+                    className="w-full h-full object-cover"
+                    loading="eager"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+              <div className="mt-4 text-xs font-mono text-slate-500">Live dispatch preview — autonomous triage, routing, and escalation.</div>
+            </div>
+            <div>
+              <h2 className="text-3xl font-bold text-white mb-4">AI Ops in Motion</h2>
+              <div className="h-1 w-20 bg-cyan-500 mb-6" />
+              <p className="text-slate-400 max-w-xl text-lg mb-6">
+                You don’t just get automation. You get an ops stack of specialized agents that execute, coordinate, and ship work without drop-offs.
+              </p>
+              <ul className="space-y-4 text-slate-300 font-mono text-sm">
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400">•</span>
+                  <span><strong className="text-slate-100">Archer</strong> — strategic orchestration, system design, and failure-proof routing.</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400">•</span>
+                  <span><strong className="text-slate-100">Vain</strong> — high-context ops memory, triage, and decision-ready briefings.</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-cyan-400">•</span>
+                  <span><strong className="text-slate-100">Coder</strong> — implementation engine, shipping new automation in days, not weeks.</span>
+                </li>
+              </ul>
+              <div className="mt-8 border border-slate-800 bg-slate-900/40 p-4 inline-flex items-center gap-4">
+                <img
+                  src={inboxOrchestrator}
+                  alt="Inbox orchestration map"
+                  className="w-32 h-20 object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="text-xs font-mono text-slate-500">Autonomous inbox orchestration — alerts, routing, and exception handling.</div>
               </div>
             </div>
           </div>
@@ -72,45 +147,61 @@ export default function Home() {
               </p>
             </div>
             
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {[
-                { 
-                  stat: "12+ Hrs/Wk", 
-                  title: "Lost to Inboxes", 
-                  desc: "Senior operators spending premium hours filtering noise and routing vendor emails instead of driving strategy.",
-                  icon: Clock
-                },
-                { 
-                  stat: "30% Margin", 
-                  title: "Wasted on Manual Syncs", 
-                  desc: "Copying data from CRM to accounting to project management software. A tax on every new customer you win.",
-                  icon: Repeat
-                },
-                { 
-                  stat: "48 Hr Lag", 
-                  title: "Decision Delay", 
-                  desc: "Waiting for manual reports to be built means making decisions on stale data. The cost is missed opportunities and prolonged errors.",
-                  icon: AlertTriangle
-                }
-              ].map((item, i) => (
-                <div key={i} className="group border border-slate-800 bg-slate-900/40 p-8 hover:bg-slate-900 flex flex-col justify-between transition-colors duration-300">
-                  <div>
-                    <div className="flex items-center space-x-4 mb-4">
-                      <div className="p-3 bg-slate-800/50 rounded-lg group-hover:bg-cyan-900/20 transition-colors">
-                        <item.icon className="w-6 h-6 text-slate-400 group-hover:text-cyan-400" />
+            <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-8">
+              <div>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  {[
+                    { 
+                      stat: "12+ Hrs/Wk", 
+                      title: "Lost to Inboxes", 
+                      desc: "Senior operators spending premium hours filtering noise and routing vendor emails instead of driving strategy.",
+                      icon: Clock
+                    },
+                    { 
+                      stat: "30% Margin", 
+                      title: "Wasted on Manual Syncs", 
+                      desc: "Copying data from CRM to accounting to project management software. A tax on every new customer you win.",
+                      icon: Repeat
+                    },
+                    { 
+                      stat: "48 Hr Lag", 
+                      title: "Decision Delay", 
+                      desc: "Waiting for manual reports to be built means making decisions on stale data. The cost is missed opportunities and prolonged errors.",
+                      icon: AlertTriangle
+                    }
+                  ].map((item, i) => (
+                    <div key={i} className="group border border-slate-800 bg-slate-900/40 p-8 hover:bg-slate-900 flex flex-col justify-between transition-colors duration-300">
+                      <div>
+                        <div className="flex items-center space-x-4 mb-4">
+                          <div className="p-3 bg-slate-800/50 rounded-lg group-hover:bg-cyan-900/20 transition-colors">
+                            <item.icon className="w-6 h-6 text-slate-400 group-hover:text-cyan-400" />
+                          </div>
+                          <h3 className="text-3xl font-bold text-white">{item.stat}</h3>
+                        </div>
+                        <h4 className="text-xl font-semibold text-slate-200 mb-3">{item.title}</h4>
+                        <p className="text-slate-400 leading-relaxed font-mono text-sm">{item.desc}</p>
                       </div>
-                      <h3 className="text-3xl font-bold text-white">{item.stat}</h3>
                     </div>
-                    <h4 className="text-xl font-semibold text-slate-200 mb-3">{item.title}</h4>
-                    <p className="text-slate-400 leading-relaxed font-mono text-sm">{item.desc}</p>
-                  </div>
+                  ))}
                 </div>
-              ))}
-            </div>
-            <div className="mt-8 pt-8 border-t border-slate-800 grid grid-cols-1 md:grid-cols-3 gap-6 text-slate-400 font-mono text-sm">
-                <div className="flex items-center gap-3"><span className="text-red-400">X</span> Them: Bloated Retainers</div>
-                <div className="flex items-center gap-3"><span className="text-red-400">X</span> Them: Generic Templates</div>
-                <div className="flex items-center gap-3"><span className="text-cyan-400">✓</span> Us: Custom Engineered Solutions</div>
+                <div className="mt-8 pt-8 border-t border-slate-800 grid grid-cols-1 md:grid-cols-3 gap-6 text-slate-400 font-mono text-sm">
+                    <div className="flex items-center gap-3"><span className="text-red-400">X</span> Them: Bloated Retainers</div>
+                    <div className="flex items-center gap-3"><span className="text-red-400">X</span> Them: Generic Templates</div>
+                    <div className="flex items-center gap-3"><span className="text-cyan-400">✓</span> Us: Custom Engineered Solutions</div>
+                </div>
+              </div>
+              <div className="border border-slate-800 bg-slate-900/60 p-6 flex flex-col gap-4">
+                <img
+                  src={costGraph}
+                  alt="Operational cost curve"
+                  className="w-full h-auto object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="text-xs font-mono text-slate-500">
+                  Every manual touch compounds. Automation compresses cost and accelerates response time.
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -161,6 +252,36 @@ export default function Home() {
           </div>
         </section>
 
+        {/* SYSTEMS WE INTEGRATE */}
+        <section className="py-24 bg-slate-950 border-b border-slate-900">
+          <div className="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="text-3xl font-bold text-white mb-4">Systems We Integrate</h2>
+              <div className="h-1 w-20 bg-cyan-500 mb-6" />
+              <p className="text-slate-400 max-w-xl text-lg mb-6">
+                We stitch together the operational stack you already pay for — without brittle connectors or copy-paste chaos.
+              </p>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-slate-300 font-mono text-sm">
+                {["Google Workspace", "Slack & Teams", "HubSpot & CRMs", "Accounting & Billing", "Project Management", "Docs & Contracts"].map((item) => (
+                  <li key={item} className="flex items-start gap-3">
+                    <span className="text-cyan-400">•</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="border border-slate-800 bg-slate-900/60 p-6">
+              <img
+                src={systemsWeTouch}
+                alt="Systems integration map"
+                className="w-full h-auto object-cover"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+        </section>
+
         {/* SOLUTIONS PREVIEW (Top 6) */}
         <section className="py-24 bg-slate-950 border-b border-slate-900 relative">
            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-900 via-slate-950 to-slate-950 opacity-50" />
@@ -204,14 +325,25 @@ export default function Home() {
         </section>
 
         {/* HOW IT WORKS (Protocol) */}
-        <section className="py-24 bg-slate-900 border-b border-slate-800">
-          <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <section className="py-24 bg-slate-900 border-b border-slate-800 relative overflow-hidden">
+          <div className="absolute inset-0 bg-gradient-to-b from-slate-900/30 via-slate-900/70 to-slate-900" />
+          <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
              <div className="mb-16 text-center">
               <h2 className="text-3xl font-bold text-white mb-4">Execution Protocol</h2>
               <div className="h-1 w-20 bg-cyan-500 mx-auto mb-6" />
               <p className="text-slate-400 max-w-2xl mx-auto text-lg">
                 The proven four-phase pipeline we use to transition a messy, manual workflow into a silent, systematic engine.
               </p>
+            </div>
+
+            <div className="mb-12 border border-slate-800 bg-slate-950/70 p-4">
+              <img
+                src={protocolPipeline}
+                alt="Execution protocol pipeline"
+                className="w-full h-auto object-cover"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-4 gap-4 relative">
