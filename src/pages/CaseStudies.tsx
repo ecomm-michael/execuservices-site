@@ -105,9 +105,7 @@ export default function CaseStudies() {
                     </span>
                   </div>
 
-                  <Link to={`/case-studies/${cs.slug}`} className="hover:text-cyan-400 transition-colors">
-                    <h3 className="text-xl font-bold text-white mb-2 leading-snug">{cs.title}</h3>
-                  </Link>
+                  <h3 className="text-xl font-bold text-white mb-2 leading-snug group-hover:text-cyan-400 transition-colors block">{cs.title}</h3>
                   <p className="text-slate-400 mb-2 text-sm line-clamp-3">{cs.challenge}</p>
 
                   {/* Composite badge */}
@@ -175,7 +173,7 @@ export default function CaseStudies() {
 
                   {/* CTA to related solution */}
                   {cs.solution_slug && (
-                    <div className="mt-5" onClick={(e) => e.stopPropagation()}>
+                    <div className="mt-5 relative z-10" onClick={(e) => e.stopPropagation()}>
                       <Link
                         to={`/solutions/${cs.solution_slug}`}
                         className={`inline-flex items-center gap-1 text-xs font-mono ${iconColor} hover:underline`}

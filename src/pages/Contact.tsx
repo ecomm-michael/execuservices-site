@@ -2,7 +2,7 @@ import { Helmet } from 'react-helmet-async'
 import { Link } from 'react-router-dom'
 import { Terminal, Send, Calendar, Mail } from 'lucide-react'
 
-const BOOKING_URL = import.meta.env.VITE_BOOKING_URL || 'mailto:hello@execuservices.com';
+const BOOKING_URL = 'https://getwaas.io/meeting'
 
 export default function Contact() {
   return (
@@ -52,8 +52,8 @@ export default function Contact() {
                  <div className="relative z-10">
                    <h3 className="text-xl font-bold text-white mb-2">Email Endpoint</h3>
                    <p className="text-slate-400 font-mono text-sm mb-4">For general inquiries and preliminary technical questions.</p>
-                   <a href="mailto:hello@execuservices.com" className="text-cyan-500 hover:text-cyan-400 font-mono text-sm inline-flex items-center space-x-2">
-                     <span>hello@execuservices.com</span>
+                   <a href="mailto:info@execuservices.net" className="text-cyan-500 hover:text-cyan-400 font-mono text-sm inline-flex items-center space-x-2">
+                     <span>info@execuservices.net</span>
                      <Send className="w-3 h-3" />
                    </a>
                  </div>

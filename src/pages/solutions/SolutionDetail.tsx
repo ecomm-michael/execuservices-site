@@ -134,7 +134,7 @@ export default function SolutionDetail() {
           <div className="lg:col-span-4 space-y-8">
              {/* CTA Card */}
              <DetailedCard className="p-6 sticky top-24 border-cyan-900 bg-[#0A0F1C]">
-                <h3 className="text-xl font-bold font-sans text-white mb-4">Ready to Deploy?</h3>
+                <h3 className="text-xl font-bold font-sans text-white mb-4">Ready to Initialize?</h3>
                 <p className="text-sm text-slate-400 font-sans mb-6">
                   Stop managing {solution.title.toLowerCase()} manually. Let's build the system.
                 </p>

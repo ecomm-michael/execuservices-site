@@ -12,7 +12,7 @@ export function Container({ children, className = '' }: { children: React.ReactN
 
 export function PageHeader({ title, subtitle }: { title: string, subtitle: string }) {
   return (
-    <div className="bg-slate-900 border-b border-slate-800 pb-16 pt-24">
+    <div className="bg-slate-900 border-b border-slate-800 pb-16 pt-24 mt-16">
       <Container>
         <div className="max-w-3xl">
           <h1 className="text-4xl md:text-5xl font-bold font-sans text-white mb-6">
@@ -36,14 +36,14 @@ export default function SolutionsHub() {
     <div className="bg-[#070A14] min-h-screen pb-24">
       <PageHeader 
         title="Solutions Command Center"
-        subtitle="Pre-architected workflows for executive leverage. Deploy exact solutions to specific operational bottlenecks."
+        subtitle="Pre-architected workflows for executive leverage. Initialize exact solutions to specific operational bottlenecks."
       />
       
       <Container className="mt-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {solutions.map((solution) => (
             <Link key={solution.slug} to={`/solutions/${solution.slug}`} className="block h-full block group">
-              <DetailedCard className="h-full flex flex-col p-6 hover:border-cyan-500/50 transition-colors duration-300 relative overflow-hidden group">
+              <DetailedCard className="h-full flex flex-col p-6 hover:border-cyan-500/50 transition-colors duration-300 relative overflow-hidden group border border-slate-800 bg-slate-900/50">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500/5 blur-3xl rounded-full group-hover:bg-cyan-500/10 transition-colors" />
                 
                 <h3 className="text-xl font-bold text-white mb-3 font-sans flex items-center gap-2">
@@ -70,7 +70,7 @@ export default function SolutionsHub() {
                   )}
                 </div>
 
-                <div className="flex items-center justify-between mt-auto pt-4 border-t border-slate-800/50">
+                <div className="flex items-center justify-between mt-auto pt-4 border-t border-slate-800/50 relative z-10">
                   <div className="text-xs font-mono text-slate-500">
                     <span className="text-cyan-400">{solution.timeline_weeks}w</span> deployment
                   </div>
