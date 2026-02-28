@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExecuServices</title>
+    <script>
+      // GitHub Pages SPA fallback: if redirected from 404.html, restore the route.
+      (function () {
+        var params = new URLSearchParams(location.search);
+        var p = params.get('p');
+        if (p) {
+          params.delete('p');
+          var newUrl = p;
+          if (params.toString()) newUrl += (p.includes('?') ? '&' : '?') + params.toString();
+          history.replaceState(null, '', newUrl);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

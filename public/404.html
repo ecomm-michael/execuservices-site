@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ExecuServices</title>
+    <script>
+      // SPA fallback for GitHub Pages.
+      // Redirect all 404s to index.html with the original path encoded.
+      (function () {
+        var base = '/' + (location.pathname.split('/')[1] || '') + '/';
+        var redirect = base + '?p=' + encodeURIComponent(location.pathname + location.search + location.hash);
+        location.replace(redirect);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
