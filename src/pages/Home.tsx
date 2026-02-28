@@ -80,25 +80,14 @@ export default function Home() {
         <section className="py-24 bg-slate-950 border-b border-slate-900 lg:px-8 px-6">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="border border-slate-800 bg-slate-900/60 p-6 shadow-2xl">
-              <div className="grid grid-cols-2 gap-2">
-                <div className="relative overflow-hidden border border-slate-700 bg-slate-950">
-                  <img
-                    src={emailbotHero}
-                    alt="AI email operator in motion"
-                    className="w-full h-full object-cover"
-                    loading="eager"
-                    decoding="async"
-                  />
-                </div>
-                <div className="relative overflow-hidden border border-slate-700 bg-slate-950">
-                  <img
-                    src={emailbotB}
-                    alt="AI email triage system"
-                    className="w-full h-full object-cover"
-                    loading="eager"
-                    decoding="async"
-                  />
-                </div>
+              <div className="relative overflow-hidden border border-slate-700 bg-slate-950">
+                <img
+                  src={emailbotHero}
+                  alt="AI email operator in motion"
+                  className="w-full h-full object-cover"
+                  loading="eager"
+                  decoding="async"
+                />
               </div>
               <div className="mt-4 text-xs font-mono text-slate-500">Live dispatch preview — autonomous triage, routing, and escalation.</div>
             </div>
