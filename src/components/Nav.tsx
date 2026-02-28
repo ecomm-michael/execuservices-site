@@ -32,7 +32,7 @@ export default function Nav() {
             // Services
           </NavLink>
           <NavLink to="/case-studies" className={navLink}>
-            // Logs
+            // Case Studies
           </NavLink>
           <NavLink to="/about" className={navLink}>
             // About

@@ -24,7 +24,7 @@ export default function CaseStudies() {
   return (
     <div className="min-h-screen bg-slate-950 text-slate-300 font-sans selection:bg-cyan-900 selection:text-cyan-50">
       <Helmet>
-        <title>Logs & Telemetry // ExecuServices</title>
+        <title>Case Studies // ExecuServices</title>
         <meta
           name="description"
           content="Before/after case studies with quantified impact and automated telemetry."
@@ -37,7 +37,7 @@ export default function CaseStudies() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
           <div className="inline-flex items-center space-x-2 px-3 py-1 border border-cyan-800 bg-cyan-950/30 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-8">
             <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
-            <span>Execution Logs</span>
+            <span>Case Studies</span>
           </div>
           <h1 className="text-4xl lg:text-6xl font-bold text-white tracking-tight mb-6">
             Proven{' '}

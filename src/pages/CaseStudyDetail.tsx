@@ -55,7 +55,7 @@ export default function CaseStudyDetail() {
           <nav className="flex items-center gap-2 text-xs font-mono text-slate-500 mb-8">
             <Link to="/case-studies" className="hover:text-cyan-400 transition-colors flex items-center gap-1">
               <ArrowLeft className="w-3 h-3" />
-              Execution Logs
+              Case Studies
             </Link>
             <span>/</span>
             <span className="text-slate-400 truncate max-w-xs">{cs.title}</span>

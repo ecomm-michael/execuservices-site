@@ -44,7 +44,7 @@ export default function Home() {
                 </div>
                 <div className="flex border-b border-slate-800 pb-2 mb-4 space-x-4">
                   <span className="text-cyan-400">Terminal</span>
-                  <span className="hover:text-slate-300 cursor-pointer">Logs</span>
+                  <span className="hover:text-slate-300 cursor-pointer">Case Studies</span>
                   <span className="hover:text-slate-300 cursor-pointer">Metrics</span>
                 </div>
                 <div className="space-y-3 opacity-80 decoration-slice">
@@ -241,7 +241,7 @@ export default function Home() {
           <div className="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             
             <div>
-              <h2 className="text-3xl font-bold text-white mb-4">Logs & Telemetry</h2>
+              <h2 className="text-3xl font-bold text-white mb-4">Case Studies</h2>
               <div className="h-1 w-20 bg-emerald-500 mb-6" />
               <p className="text-slate-400 mb-8 text-lg">
                 We believe in proof, not promises. Track our impact via concrete outcomes. (We use composite case studies to fiercely protect our clients' proprietary workflows.)
@@ -252,7 +252,7 @@ export default function Home() {
                   <span className="text-emerald-400 text-xs font-mono uppercase tracking-wider block mb-2">Professional Services</span>
                   <h4 className="text-xl font-bold text-slate-200 mb-2">12 Hrs/Week Reclaimed</h4>
                   <p className="text-slate-400 font-mono text-sm mb-4">Automated prioritization routing allowed 3 partners to stop managing inbox chaos at 10 PM.</p>
-                  <Link to="/case-studies" className="text-cyan-400 hover:text-cyan-300 font-mono text-sm inline-flex items-center">Read Telemetry <ArrowRight className="w-4 h-4 ml-1"/></Link>
+                  <Link to="/case-studies" className="text-cyan-400 hover:text-cyan-300 font-mono text-sm inline-flex items-center">Read Case Study <ArrowRight className="w-4 h-4 ml-1"/></Link>
                 </div>
               </div>
             </div>
