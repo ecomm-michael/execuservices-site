@@ -35,7 +35,7 @@ export default function Nav() {
             // Logs
           </NavLink>
           <NavLink to="/about" className={navLink}>
-            // Architecture
+            // About
           </NavLink>
           <Link
             to="/contact"

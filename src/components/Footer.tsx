@@ -42,19 +42,19 @@ export default function Footer() {
             <li className="flex items-center space-x-2">
                <span className="text-slate-600">/</span>
               <Link className="hover:text-cyan-400 transition-colors" to="/case-studies">
-                Telemetry_Logs
+                Telemetry Logs
               </Link>
             </li>
             <li className="flex items-center space-x-2">
                <span className="text-slate-600">/</span>
               <Link className="hover:text-cyan-400 transition-colors" to="/about">
-                Architecture
+                About
               </Link>
             </li>
              <li className="flex items-center space-x-2">
                <span className="text-slate-600">/</span>
               <Link className="hover:text-cyan-400 transition-colors" to="/contact">
-                Contact_Init
+                Contact
               </Link>
             </li>
           </ul>
