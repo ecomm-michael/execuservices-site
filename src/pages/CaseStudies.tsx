@@ -105,7 +105,9 @@ export default function CaseStudies() {
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-bold text-white mb-2 leading-snug">{cs.title}</h3>
+                  <Link to={`/case-studies/${cs.slug}`} className="hover:text-cyan-400 transition-colors">
+                    <h3 className="text-xl font-bold text-white mb-2 leading-snug">{cs.title}</h3>
+                  </Link>
                   <p className="text-slate-400 mb-2 text-sm line-clamp-3">{cs.challenge}</p>
 
                   {/* Composite badge */}
