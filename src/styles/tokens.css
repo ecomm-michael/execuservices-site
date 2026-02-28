@@ -1,0 +1,35 @@
+:root{
+  /* ===== ExecuServices tokens ===== */
+  --bg0:#070A14;
+  --bg1:#0B1020;
+  --card:#0E1730;
+  --stroke:rgba(148,163,184,.22);
+  --text:#E2E8F0;
+  --muted:rgba(226,232,240,.72);
+
+  --accent:#A5B4FC;      /* indigo-ish */
+  --accent2:#34D399;     /* emerald */
+  --accent3:#F472B6;     /* pink */
+
+  --radius-sm:12px;
+  --radius-md:16px;
+  --radius-lg:22px;
+
+  --shadow-soft:0 1px 0 rgba(255,255,255,.04) inset, 0 20px 60px rgba(0,0,0,.35);
+  --shadow-glow:0 0 0 1px rgba(165,180,252,.22), 0 0 42px rgba(165,180,252,.14);
+
+  --grid-size:26px;
+  --dur-fast:140ms;
+  --dur:220ms;
+  --ease:cubic-bezier(.2,.9,.2,1);
+}
+
+/* Optional light mode foundation (not wired to a toggle yet) */
+:root[data-theme="light"]{
+  --bg0:#F8FAFC;
+  --bg1:#FFFFFF;
+  --card:#FFFFFF;
+  --stroke:rgba(2,6,23,.12);
+  --text:#0B1220;
+  --muted:rgba(2,6,23,.72);
+}

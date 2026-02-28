@@ -1,0 +1,130 @@
+{
+  "_meta": {
+    "note": "All case studies below are COMPOSITE examples. They represent patterns observed across multiple engagements with similar business types. Names, industries, and figures are illustrative. No real client is identified or implied.",
+    "disclaimer": "Results vary. These composites reflect realistic outcomes from well-executed engagements — not guarantees. Individual results depend on your business context, team, and commitment to implementation."
+  },
+  "case_studies": [
+    {
+      "composite": true,
+      "disclaimer": "Composite example. Not based on any single real client. Figures are illustrative of typical outcomes in this engagement type.",
+      "slug": "professional-services-inbox",
+      "title": "From 4 Hours of Email to 45 Minutes: A Professional Services Firm",
+      "industry": "Professional Services (Legal/Consulting)",
+      "size": "12-person firm, 3 partners",
+      "challenge": "Three partners were each spending 3-4 hours daily managing email. Client communications, internal threads, and vendor noise were all landing in the same inbox. Urgent client matters were missed. Partners were checking email at 10pm to 'catch up.'",
+      "solution_slug": "executive-inbox-zero",
+      "what_changed": [
+        "Separated client, internal, and vendor email streams via smart routing",
+        "Built a priority client list that always surfaces to top regardless of arrival time",
+        "Created delegation segment for paralegal team to action routine client updates",
+        "Set up end-of-day digest replacing the late-night inbox scroll"
+      ],
+      "outcome": {
+        "time_saved_per_week_hrs": 12,
+        "team_members_impacted": 3,
+        "headline": "Partners reclaimed 12 hours/week collectively. Nights went quiet.",
+        "qualitative": "The team reported their biggest shift was psychological — they stopped feeling like they were always behind. Response time to priority clients actually improved because those messages were no longer buried."
+      },
+      "timeline": "2 weeks from kickoff to full implementation",
+      "key_lesson": "The first instinct is to just add more filters. The real fix is designing inbox architecture around how you actually work — not how email clients assume you work."
+    },
+    {
+      "composite": true,
+      "disclaimer": "Composite example. Not based on any single real client. Figures are illustrative of typical outcomes in this engagement type.",
+      "slug": "retail-ops-reporting",
+      "title": "Tuesday Morning Numbers: How a Multi-Location Retail Operator Got a Real Dashboard",
+      "industry": "Retail / Multi-location Operations",
+      "size": "4 locations, 40 employees",
+      "challenge": "The owner was manually pulling numbers from three systems every Monday morning — POS, inventory, and payroll — to build a weekly summary for their Monday leadership meeting. The process took 3-4 hours and the data was already 48-72 hours old by the time it was presented.",
+      "solution_slug": "decision-ready-reporting",
+      "what_changed": [
+        "Connected POS, inventory, and payroll systems into a single data pipeline",
+        "Built a live dashboard showing revenue, labor %, inventory levels, and margin by location",
+        "Set up a Monday 6am automated email summary ready before the leadership meeting",
+        "Configured threshold alerts: if any location's labor % crosses 35%, owner gets a text"
+      ],
+      "outcome": {
+        "hours_saved_per_week": 4,
+        "decision_lag_reduction_hours": 48,
+        "headline": "Owner went from 4-hour manual report to zero. Data is now live, not lagged.",
+        "qualitative": "The dashboard caught a labor cost creep at one location mid-month that would have been a problem by quarter end. Caught early, it was a one-conversation fix. Before, they'd have found out at month-end when it was too late."
+      },
+      "timeline": "3 weeks including data source mapping and dashboard build",
+      "key_lesson": "Most small-to-mid operators have all the data they need — it's just in three different places. The ROI is in connecting it, not in getting more data."
+    },
+    {
+      "composite": true,
+      "disclaimer": "Composite example. Not based on any single real client. Figures are illustrative of typical outcomes in this engagement type.",
+      "slug": "services-firm-client-retention",
+      "title": "The Silent Churn Problem: How a Services Firm Caught the Warning Signs",
+      "industry": "B2B Services (Marketing/Agency)",
+      "size": "Agency with 35 active client accounts",
+      "challenge": "Account churn felt random until a pattern emerged: clients who left had almost always been 'quiet' for 60+ days before their contract ended. No complaints — they just stopped engaging and didn't renew. The team had no system to catch this early.",
+      "solution_slug": "client-communication-engine",
+      "what_changed": [
+        "Built a client health score based on engagement signals: email open rates, meeting attendance, response time to deliverables",
+        "Implemented a tiered check-in cadence (monthly for standard clients, bi-weekly for strategic accounts)",
+        "Created milestone triggers: 90-day anniversary, mid-contract check-in, 60 days before renewal",
+        "Drafted check-in email templates in the account manager's voice, sent as drafts for one-tap approval"
+      ],
+      "outcome": {
+        "churn_reduction_pct": "~30% reduction in non-renewal rate in the 6 months post-implementation",
+        "accounts_flagged_early": 6,
+        "headline": "6 at-risk accounts identified and saved before renewal conversations became last-minute.",
+        "qualitative": "One account flagged by the health score had a legitimate service delivery concern that wasn't being voiced. Catching it 90 days out turned what would have been a lost account into an expanded contract after they resolved the issue."
+      },
+      "timeline": "3 weeks including CRM setup and cadence mapping",
+      "key_lesson": "Clients rarely tell you they're unhappy before they leave. The system needs to notice for you — and give you enough runway to actually do something about it."
+    },
+    {
+      "composite": true,
+      "disclaimer": "Composite example. Not based on any single real client. Figures are illustrative of typical outcomes in this engagement type.",
+      "slug": "franchise-ops-runbooks",
+      "title": "Scaling Without the Chaos: Ops Documentation at a Growing Franchise",
+      "industry": "Franchised Service Business",
+      "size": "3 locations, growing to 5",
+      "challenge": "The owner was the manual for everything. New location managers called them personally for answers to questions that had been answered 50 times before. Opening a new location meant weeks of the owner being physically present to 'show how we do things.' There was no documentation — just the owner.",
+      "solution_slug": "ops-runbook-automation",
+      "what_changed": [
+        "Conducted extraction interviews with owner and two veteran managers to capture tribal knowledge",
+        "Documented 18 core operational processes in a searchable Notion knowledge base",
+        "Built a location manager onboarding track: 30-day guided playbook with checkpoints",
+        "Created automated daily/weekly task checklists triggered in the project management tool",
+        "Set up quarterly documentation review reminders so nothing went stale"
+      ],
+      "outcome": {
+        "owner_hours_freed_per_new_location": "~3 weeks",
+        "inbound_questions_reduced_pct": "~65% reduction in owner receiving operational questions",
+        "headline": "New location number 4 opened with the owner present for 4 days, not 4 weeks.",
+        "qualitative": "The owner described it as 'finally being able to trust the business to run without me in it.' Two managers said they felt more confident and made fewer errors because they knew exactly where to find the answer to any question."
+      },
+      "timeline": "5 weeks including knowledge extraction and system build",
+      "key_lesson": "The hardest part isn't writing the documentation — it's extracting the knowledge. Most operators don't realize how much they know that isn't written down anywhere. You need a structured extraction process, not just a writing exercise."
+    },
+    {
+      "composite": true,
+      "disclaimer": "Composite example. Not based on any single real client. Figures are illustrative of typical outcomes in this engagement type.",
+      "slug": "software-vendor-audit",
+      "title": "The Subscription Audit: Finding $3,400/Month in Unused Software",
+      "industry": "Technology / SaaS Company",
+      "size": "28-person company",
+      "challenge": "As the team grew, software subscriptions accumulated. Nobody was tracking the full stack. The CFO had a rough number but wasn't confident in it. An offhand audit revealed licenses for tools the team hadn't actively used in 6+ months, and three tools with overlapping functionality all paying full price.",
+      "solution_slug": "vendor-and-contract-command",
+      "what_changed": [
+        "Inventoried all 47 software subscriptions across credit card statements and admin accounts",
+        "Mapped actual usage against seat counts for the top 20 tools",
+        "Identified 6 subscriptions with <20% utilization across the team",
+        "Created renewal calendar with 90-day advance alerts for all contracts",
+        "Built negotiation briefs for 4 upcoming renewals with benchmark pricing data"
+      ],
+      "outcome": {
+        "monthly_savings_found": "$3,400/month ($40,800 annualized)",
+        "contracts_flagged_for_renegotiation": 4,
+        "headline": "Found $40K+ in annual savings in a 2-week engagement. ROI was clear before the invoice arrived.",
+        "qualitative": "The CEO said the most valuable part wasn't the savings — it was finally knowing what they were paying for. 'We had 47 subscriptions. I thought it was closer to 20.' The renewal calendar alone changed how they approach vendor conversations."
+      },
+      "timeline": "2 weeks for audit and system build",
+      "key_lesson": "Software sprawl is almost universal above 20 employees. The savings are usually there — the bottleneck is someone taking the time to actually look. We make that systematic instead of a one-time fire drill."
+    }
+  ]
+}

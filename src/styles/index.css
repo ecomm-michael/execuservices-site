@@ -1,0 +1,41 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { color-scheme: dark; }
+
+  body {
+    font-family: theme('fontFamily.sans');
+    background: radial-gradient(900px 400px at 20% 0%, rgba(165,180,252,.12), transparent 55%),
+                radial-gradient(900px 460px at 80% 10%, rgba(52,211,153,.10), transparent 60%),
+                linear-gradient(180deg, var(--bg1), var(--bg0));
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  ::selection { background: rgba(165,180,252,.28); }
+}
+
+@layer components {
+  .card {
+    background: linear-gradient(180deg, rgba(14,23,48,.86), rgba(14,23,48,.74));
+    border: 1px solid var(--stroke);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-soft);
+    backdrop-filter: blur(10px);
+  }
+
+  .chip {
+    border: 1px solid rgba(148,163,184,.26);
+    background: rgba(2,6,23,.35);
+    border-radius: 999px;
+    padding: .35rem .7rem;
+  }
+
+  .glow-ring {
+    box-shadow: var(--shadow-glow);
+  }
+}

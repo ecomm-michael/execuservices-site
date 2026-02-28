@@ -1,0 +1,22 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="180" y1="120" x2="1040" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A5B4FC"/>
+      <stop offset="0.45" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 320) rotate(90) scale(340 640)">
+      <stop stop-color="#111B33"/>
+      <stop offset="1" stop-color="#070A14"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="80" y="86" width="1040" height="458" rx="28" fill="#0B1020" stroke="rgba(148,163,184,0.25)"/>
+  <path d="M180 410C310 210 890 210 1020 410" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M240 472C340 330 860 330 960 472" stroke="rgba(165,180,252,0.75)" stroke-width="8" stroke-linecap="round"/>
+
+  <text x="180" y="260" fill="#E2E8F0" font-family="Space Grotesk, system-ui" font-size="64" font-weight="700" letter-spacing="-0.02em">ExecuServices</text>
+  <text x="180" y="320" fill="rgba(226,232,240,0.82)" font-family="IBM Plex Sans, system-ui" font-size="32" font-weight="500">Secure, production-grade automations & AI integrations</text>
+  <text x="180" y="365" fill="rgba(226,232,240,0.68)" font-family="IBM Plex Sans, system-ui" font-size="24" font-weight="400">Automate Smarter. Execute Better.</text>
+</svg>

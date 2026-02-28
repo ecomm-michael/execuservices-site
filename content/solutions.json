@@ -1,0 +1,347 @@
+{
+  "solutions": [
+    {
+      "slug": "executive-inbox-zero",
+      "title": "Executive Inbox Zero",
+      "hero": "Stop managing email. Start leading.",
+      "problem": "Your inbox is running you. 200+ emails a day, half of them noise, and the ones that matter are buried. You're spending 3+ hours daily just triaging — hours that should be going to strategy, relationships, and decisions that actually move the needle.",
+      "stakes": "At your rate, every hour in your inbox costs your business. Multiply that by 250 working days. That's tens of thousands of dollars in lost executive output — per year — just from email.",
+      "before": [
+        "Checking email first thing every morning (and last thing every night)",
+        "Manually sorting, flagging, and re-reading threads",
+        "Delegating email verbally, then chasing for updates",
+        "Missing high-priority messages buried under newsletters"
+      ],
+      "after": [
+        "One curated digest each morning — only what requires your attention",
+        "Auto-routing handles vendor threads, newsletters, and internal updates",
+        "Delegation happens via rules, not conversations",
+        "Important contacts always surface instantly"
+      ],
+      "what_we_build": [
+        "Email triage rules and filters tuned to your workflow",
+        "Automatic labeling and priority scoring logic",
+        "Delegated inbox segments for your EA or team",
+        "Weekly digest templates with action-required summaries",
+        "Unsubscribe and suppression workflows for noise reduction"
+      ],
+      "guardrails": [
+        "We never delete email — only sort and label",
+        "You review all delegation logic before it goes live",
+        "Full audit trail of every routing decision",
+        "Rollback available within 48 hours of any change"
+      ],
+      "timeline_weeks": 2,
+      "faq": [
+        {
+          "q": "Do I need to switch email providers?",
+          "a": "No. We work with Gmail and Outlook as-is. No migrations, no new tools unless you want them."
+        },
+        {
+          "q": "What if my email patterns are unusual?",
+          "a": "We spend the first week mapping your actual patterns before building anything. The system is custom to you."
+        },
+        {
+          "q": "Can my EA be part of this?",
+          "a": "Yes. We build the architecture so your EA can manage your inbox without ever needing your password."
+        }
+      ],
+      "primary_cta": { "label": "Book an Inbox Audit", "action": "schedule" },
+      "secondary_cta": { "label": "See How It Works", "action": "learn-more" }
+    },
+    {
+      "slug": "decision-ready-reporting",
+      "title": "Decision-Ready Reporting",
+      "hero": "Stop chasing numbers. Start making calls.",
+      "problem": "Every time you need a business update, someone has to pull data from three different tools, paste it into a spreadsheet, and format it into a slide. By the time you see it, it's already stale — and making a decision on stale data means your best thinking is built on a shaky foundation.",
+      "stakes": "Data lag costs decisions. A 48-hour lag on a key metric that's trending the wrong direction can be the difference between catching a problem and inheriting a crisis.",
+      "before": [
+        "Asking your team for reports and waiting 1-2 days",
+        "Numbers from different systems don't match",
+        "You're formatting data yourself before board calls",
+        "No single source of truth — everyone has their own spreadsheet"
+      ],
+      "after": [
+        "Live dashboard accessible on any device, any time",
+        "Automated weekly report delivered to your inbox Monday morning",
+        "One version of the truth — all systems synced",
+        "Alerts when key metrics cross thresholds you care about"
+      ],
+      "what_we_build": [
+        "Data pipeline connecting your key business tools (CRM, accounting, ops)",
+        "Executive dashboard with KPIs you select",
+        "Automated weekly/monthly report with narrative summaries",
+        "Threshold alerts via email or SMS",
+        "Board-ready export templates"
+      ],
+      "guardrails": [
+        "Read-only integrations — we pull data, never push unsanctioned changes",
+        "You approve the KPI set before we build anything",
+        "All credentials stored in your environment, not ours",
+        "Access controls so each stakeholder sees only what they should"
+      ],
+      "timeline_weeks": 3,
+      "faq": [
+        {
+          "q": "Which tools do you integrate with?",
+          "a": "Most major business tools: QuickBooks, Xero, Stripe, HubSpot, Salesforce, Shopify, Google Analytics, and more. We'll confirm compatibility in discovery."
+        },
+        {
+          "q": "We already have a BI tool. Can you use it?",
+          "a": "Yes. We can build on top of Looker, Tableau, or Power BI if you already have licenses. Or recommend a lighter-weight option."
+        },
+        {
+          "q": "How long until we see the first dashboard?",
+          "a": "Typically a working prototype within 10 business days. We build in layers — start with 3-5 critical KPIs, then expand."
+        }
+      ],
+      "primary_cta": { "label": "Map My Data Landscape", "action": "schedule" },
+      "secondary_cta": { "label": "View Sample Dashboard", "action": "learn-more" }
+    },
+    {
+      "slug": "ai-executive-assistant",
+      "title": "AI Executive Assistant Layer",
+      "hero": "The leverage of a full-time EA at a fraction of the cost.",
+      "problem": "You have too many meetings, too many follow-ups, and too many decisions that don't need to be yours. But hiring a full-time executive assistant is a $60-80K commitment — and training them takes months. Meanwhile, you're doing EA-level work yourself every single day.",
+      "stakes": "If you're doing $5K/hour strategic work but spending 2 hours a day on $25/hour administrative tasks, that's an annual loss in potential output that dwarfs the cost of fixing it.",
+      "before": [
+        "Scheduling meetings yourself — back and forth over email",
+        "Writing your own follow-up emails after calls",
+        "Manually preparing agendas and pre-read documents",
+        "No one tracking your action items across meetings"
+      ],
+      "after": [
+        "AI handles all scheduling — sends, confirms, and reschedules",
+        "Auto-generated follow-up emails ready for your one-tap approval",
+        "Meeting briefs prepared automatically from calendar + CRM data",
+        "Running action item list surfaced before every relevant meeting"
+      ],
+      "what_we_build": [
+        "Scheduling automation connected to your calendar",
+        "Meeting prep workflow pulling contact history and agenda templates",
+        "Post-meeting follow-up drafts delivered to your drafts folder",
+        "Action item capture and tracking system",
+        "Communication templates calibrated to your voice and style"
+      ],
+      "guardrails": [
+        "Nothing sends without your explicit approval — drafts only until you approve",
+        "Your voice and tone are preserved; you review all templates",
+        "No AI impersonation of you without your knowledge and sign-off",
+        "Full log of all automated actions"
+      ],
+      "timeline_weeks": 3,
+      "faq": [
+        {
+          "q": "Will this actually sound like me?",
+          "a": "We spend dedicated time calibrating tone and voice. You'll review and edit samples until they're right before anything goes near your contacts."
+        },
+        {
+          "q": "Can this work alongside a human EA?",
+          "a": "Absolutely. Many clients use this to amplify a part-time EA — the AI handles the repetitive tasks, the human handles judgment calls."
+        },
+        {
+          "q": "What if I'm worried about AI sending things I didn't authorize?",
+          "a": "Nothing auto-sends. Every outbound action requires your approval. We can adjust the autonomy level as trust builds over time."
+        }
+      ],
+      "primary_cta": { "label": "Get a Free Hour Back Today", "action": "schedule" },
+      "secondary_cta": { "label": "See What Gets Automated", "action": "learn-more" }
+    },
+    {
+      "slug": "ops-runbook-automation",
+      "title": "Ops Runbook Automation",
+      "hero": "Stop re-explaining how things work. Build systems that run themselves.",
+      "problem": "Every time someone new joins the team, or someone takes vacation, your operations grind to a halt. Not because the work is hard — but because the knowledge is trapped in people's heads. You're the manual, and the manual is always busy.",
+      "stakes": "Key-person dependency is a business risk, not just an inconvenience. One departure or medical leave can expose critical gaps in written process — and expose you to liability, quality failures, or costly mistakes.",
+      "before": [
+        "New hires are onboarded by shadowing (expensive, inconsistent)",
+        "Same questions answered over and over by key staff",
+        "Processes only exist in email threads and tribal memory",
+        "No way to enforce standards — everyone does it differently"
+      ],
+      "after": [
+        "Every core process documented, searchable, and up to date",
+        "New hires self-onboard from structured playbooks",
+        "Recurring tasks automated or guided by checklists",
+        "Consistency enforced through systems, not supervision"
+      ],
+      "what_we_build": [
+        "Process audit and documentation of your top 10-20 recurring workflows",
+        "Structured runbooks in a central knowledge base",
+        "Automated task triggers for recurring routines",
+        "Onboarding flow for new team members with built-in checkpoints",
+        "Review cadence reminders to keep documentation current"
+      ],
+      "guardrails": [
+        "Processes are validated by your team before they become official",
+        "Documentation ownership assigned to specific roles, not just one person",
+        "No process is locked — all editable by your team",
+        "We build in version history so you can trace changes"
+      ],
+      "timeline_weeks": 4,
+      "faq": [
+        {
+          "q": "We've tried writing SOPs before. They always go stale.",
+          "a": "We build in a maintenance cadence — quarterly review triggers, ownership assignment, and version control. Documentation that's owned stays current."
+        },
+        {
+          "q": "How do you extract knowledge from our team?",
+          "a": "Structured interviews, screen recording sessions, and process mapping workshops. We do the extraction — your team just shows us what they do."
+        },
+        {
+          "q": "What platform do you build this in?",
+          "a": "We use tools you already have or recommend battle-tested options like Notion, Confluence, or ClickUp depending on your stack."
+        }
+      ],
+      "primary_cta": { "label": "Audit My Top Processes", "action": "schedule" },
+      "secondary_cta": { "label": "See a Sample Runbook", "action": "learn-more" }
+    },
+    {
+      "slug": "client-communication-engine",
+      "title": "Client Communication Engine",
+      "hero": "Stop letting client relationships slip through the cracks.",
+      "problem": "You've built real relationships with your clients — but staying on top of them at scale is exhausting. Follow-ups fall through the cracks. Check-ins feel transactional. Important milestones go unacknowledged. And the clients who feel neglected are the ones least likely to tell you before they leave.",
+      "stakes": "Retention is cheaper than acquisition. A 5% improvement in client retention can increase profits by 25-95%. The communication system you don't have is costing you more renewals than your best salesperson is winning.",
+      "before": [
+        "Relying on memory or sticky notes for follow-up timing",
+        "Inconsistent touchpoints — some clients hear from you too much, others too little",
+        "No systematic milestone recognition (anniversaries, closings, referrals)",
+        "Account health only visible when something goes wrong"
+      ],
+      "after": [
+        "Automated check-in cadence for every client tier",
+        "Milestone triggers: anniversaries, renewals, referral thank-yous",
+        "Account health scoring surfaced weekly",
+        "Personal-feeling communications at scale, drafted for your review"
+      ],
+      "what_we_build": [
+        "Client tier segmentation and communication cadence map",
+        "CRM automation for check-in sequences and milestone triggers",
+        "Email/message templates calibrated to your voice by client stage",
+        "Account health scorecard with early warning flags",
+        "Referral recognition and nurture workflow"
+      ],
+      "guardrails": [
+        "All automation templates reviewed and approved by you first",
+        "Clients are never bombarded — frequency caps built in by default",
+        "Personalization fields are always verified before sending",
+        "Easy opt-down path for clients who prefer less contact"
+      ],
+      "timeline_weeks": 3,
+      "faq": [
+        {
+          "q": "Will clients know this is automated?",
+          "a": "If we do our job right, no — and it shouldn't matter. The goal is genuine value delivery, not the illusion of it. We calibrate tone so it reads like you."
+        },
+        {
+          "q": "We only have 20 clients. Is this worth it?",
+          "a": "At 20 clients, this is even more valuable — each relationship matters more. We'll right-size the system to your scale."
+        },
+        {
+          "q": "Which CRM do you work with?",
+          "a": "HubSpot, Salesforce, and most major CRMs. If you don't have one yet, we'll recommend and set up the right fit."
+        }
+      ],
+      "primary_cta": { "label": "Assess My Client Retention Risk", "action": "schedule" },
+      "secondary_cta": { "label": "See the Cadence Design", "action": "learn-more" }
+    },
+    {
+      "slug": "hiring-and-onboarding-system",
+      "title": "Hiring & Onboarding System",
+      "hero": "Hire faster. Onboard better. Lose fewer people in the first 90 days.",
+      "problem": "Every hire is a crisis-driven scramble. You post a job, get flooded with applications, spend hours in interviews, and finally make an offer — only to have the person quit three months in because they were never properly set up for success. Then you do it all again.",
+      "stakes": "The average bad hire costs 30% of that employee's first-year salary. But even good hires who leave early cost you in recruiting fees, training time, and team morale — before producing a dollar of value.",
+      "before": [
+        "Job descriptions written from scratch every time",
+        "Applications screened manually, inconsistently",
+        "Interviews that vary by interviewer with no scoring rubric",
+        "Onboarding is 'figure it out as you go' for every new hire"
+      ],
+      "after": [
+        "Templated, reusable job descriptions and screening criteria",
+        "Automated application filtering and first-round screening",
+        "Structured interview scorecards aligned to role requirements",
+        "90-day onboarding plan that runs without your intervention"
+      ],
+      "what_we_build": [
+        "Job description library and role requirement templates",
+        "Applicant tracking workflow with automated screening steps",
+        "Interview scoring rubric and question bank by role type",
+        "Offer letter automation and pre-start checklist",
+        "30-60-90 day onboarding track with checkpoints and manager prompts"
+      ],
+      "guardrails": [
+        "All screening criteria reviewed for legal compliance before use",
+        "No automation in final hiring decisions — AI assists, humans decide",
+        "Candidates always receive timely communication at every stage",
+        "Onboarding materials owned by your team and fully editable"
+      ],
+      "timeline_weeks": 4,
+      "faq": [
+        {
+          "q": "Can this work for a small team that hires occasionally?",
+          "a": "Yes — that's often the best use case. Occasional hiring means you benefit most from having a repeatable system ready when you need it."
+        },
+        {
+          "q": "Do you handle the actual recruiting?",
+          "a": "We build the system, not the pipeline. If you need active sourcing, we can recommend recruiting partners — but our work is the process infrastructure."
+        },
+        {
+          "q": "What about compliance — is the screening legal?",
+          "a": "We flag compliance considerations and design criteria around skills and qualifications, not protected characteristics. You'll also have your counsel review before launch."
+        }
+      ],
+      "primary_cta": { "label": "Fix My Hiring Process", "action": "schedule" },
+      "secondary_cta": { "label": "See the 90-Day Onboarding Template", "action": "learn-more" }
+    },
+    {
+      "slug": "vendor-and-contract-command",
+      "title": "Vendor & Contract Command Center",
+      "hero": "Know exactly what you're paying for — and when it's up for renegotiation.",
+      "problem": "Somewhere in your business are 12-30 vendor relationships. Some auto-renew without notice. Some have rate increases buried in their terms. Some you're paying for but barely using. You won't find out about any of this until it's already costing you money.",
+      "stakes": "Most businesses overspend on vendor contracts by 15-25% annually. Missed renewal windows, unused seats, and unchallenged rate creep compound silently until someone does an audit.",
+      "before": [
+        "Vendor contracts spread across emails, folders, and filing cabinets",
+        "Auto-renewals caught too late to negotiate",
+        "No inventory of what tools/subscriptions are actually in use",
+        "Renewal negotiations rushed because you didn't see them coming"
+      ],
+      "after": [
+        "Central vendor registry with contract terms, costs, and renewal dates",
+        "90-day advance alerts before any contract renews",
+        "Utilization review flagging underused subscriptions",
+        "Negotiation briefs prepared before every renewal conversation"
+      ],
+      "what_we_build": [
+        "Vendor inventory and contract database (structured, searchable)",
+        "Renewal calendar with automated advance alerts",
+        "Cost-per-seat and utilization tracking integrations",
+        "Vendor performance scorecard template",
+        "Negotiation preparation checklist and brief template"
+      ],
+      "guardrails": [
+        "All contract data stored in your environment — we have no persistent access",
+        "No vendor communications made on your behalf without explicit instruction",
+        "Utilization data pulled read-only from your admin dashboards",
+        "Full handoff documentation so your team maintains this independently"
+      ],
+      "timeline_weeks": 2,
+      "faq": [
+        {
+          "q": "What if our contracts are all paper-based?",
+          "a": "We'll help you digitize and index them. It takes more time upfront but the ROI on the first avoided auto-renewal usually pays for the engagement."
+        },
+        {
+          "q": "Can you help us actually renegotiate contracts?",
+          "a": "We prepare the brief and the leverage — you make the call. If you want a negotiation coach or third party involved, we can recommend specialists."
+        },
+        {
+          "q": "How many vendors is this designed for?",
+          "a": "Works well for 10-100+ vendors. Below 10, a simple spreadsheet might suffice and we'll tell you that honestly."
+        }
+      ],
+      "primary_cta": { "label": "Audit My Vendor Spend", "action": "schedule" },
+      "secondary_cta": { "label": "See the Contract Registry", "action": "learn-more" }
+    }
+  ]
+}

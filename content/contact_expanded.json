@@ -1,0 +1,155 @@
+{
+  "contact_page": {
+    "meta": {
+      "title": "Map Your Automation Opportunity // ExecuServices",
+      "description": "30-minute workflow diagnostic. We'll identify your top friction points and tell you which ones are automatable, what it would take, and whether we're the right fit."
+    },
+    "hero": {
+      "badge": "Workflow Diagnostic",
+      "headline": "This isn't a sales call.",
+      "headline_accent": "It's a diagnostic.",
+      "subheadline": "In 30 minutes, we'll map your top operational friction points, identify which ones are automatable, and give you a straight answer on whether we're the right fit — and what it would take.",
+      "callout": "No pitch deck. No proposal on the first call. Just a structured conversation about your actual workflow problems."
+    },
+    "reframe": {
+      "label": "What to expect",
+      "items": [
+        {
+          "step": "01",
+          "title": "You describe the problem",
+          "detail": "Tell us the workflow that's eating the most time, causing the most errors, or keeping something from scaling. Be specific — the clearer the problem, the more useful the conversation."
+        },
+        {
+          "step": "02",
+          "title": "We map it together",
+          "detail": "We'll ask targeted questions about your tools, the current manual steps, what breaks, and what a good outcome looks like. You'll leave with a clearer picture of your own process."
+        },
+        {
+          "step": "03",
+          "title": "You get a straight answer",
+          "detail": "We'll tell you: what's automatable, what isn't, roughly what it would take to build, and whether ExecuServices is the right partner for it. If we're not the right fit, we'll say so."
+        }
+      ]
+    },
+    "qualification": {
+      "headline": "Is this a good fit?",
+      "subheadline": "Be honest with yourself. We'll be honest with you.",
+      "good_fit": {
+        "label": "This works well when:",
+        "items": [
+          "You have a specific, recurring manual process you want to eliminate or streamline",
+          "You have existing tools and infrastructure — we integrate, we don't start from scratch",
+          "You're willing to invest in a solution that's built right, not the cheapest option available",
+          "Someone on your team can own the operational relationship post-launch",
+          "You're comfortable with a 2–6 week build cycle depending on scope"
+        ]
+      },
+      "not_good_fit": {
+        "label": "This is NOT a good fit if:",
+        "items": [
+          "You want a chatbot or a generic AI tool that doesn't integrate with your systems",
+          "You need something live tomorrow — we don't rush work that touches production operations",
+          "You're not sure what the problem is yet — start with the process audit instead",
+          "Your budget is primarily in time rather than capital — custom automation is an investment"
+        ]
+      }
+    },
+    "preflight_checklist": {
+      "headline": "Before we talk",
+      "subheadline": "You'll get more out of the call if you can answer these going in. Rough answers are fine — we'll sharpen them together.",
+      "items": [
+        {
+          "label": "The Process",
+          "prompt": "Which specific workflow do you want to improve? Describe it in the order it actually happens — from trigger to completion.",
+          "accent": "cyan"
+        },
+        {
+          "label": "The Tools",
+          "prompt": "Which software platforms are involved? (CRM, project management, billing, communication, databases.) Even partial lists are useful.",
+          "accent": "emerald"
+        },
+        {
+          "label": "The Cost",
+          "prompt": "How many hours per week/month does this process consume? How many people touch it? What breaks or gets dropped?",
+          "accent": "blue"
+        },
+        {
+          "label": "The Constraint",
+          "prompt": "Are there security, compliance, or access requirements we need to know about? (HIPAA, SOC2, GDPR, internal access policies.)",
+          "accent": "purple"
+        }
+      ]
+    },
+    "channels": {
+      "primary": {
+        "type": "calendar",
+        "label": "Book a Discovery Call",
+        "description": "30-minute workflow diagnostic. Pick a time that works.",
+        "cta": "Reserve Your Slot",
+        "accent": "emerald",
+        "url": "#calendar"
+      },
+      "secondary": {
+        "type": "email",
+        "label": "Send a Message",
+        "description": "Prefer to write it out first? Send us the workflow you want to talk about and we'll respond with initial thoughts before scheduling.",
+        "cta": "hello@execuservices.com",
+        "accent": "cyan",
+        "url": "mailto:hello@execuservices.com"
+      }
+    },
+    "what_happens_next": {
+      "headline": "What happens after you book",
+      "subheadline": "No ambiguity. Here's exactly what comes next.",
+      "steps": [
+        {
+          "step": "1",
+          "title": "Confirmation email",
+          "detail": "You'll get a calendar invite with a short intake form. Takes 5 minutes. Helps us come prepared."
+        },
+        {
+          "step": "2",
+          "title": "30-minute diagnostic call",
+          "detail": "We map your workflow together. You'll leave with clarity on what's automatable and what it would take."
+        },
+        {
+          "step": "3",
+          "title": "Written summary",
+          "detail": "Within 48 hours: a written summary of what we discussed, what we'd recommend, and next steps — whether that's a proposal from us or a different path entirely."
+        },
+        {
+          "step": "4",
+          "title": "Your decision",
+          "detail": "You decide whether to proceed. No pressure, no follow-up sequence. If the fit is right, we move. If not, the summary is still useful."
+        }
+      ]
+    },
+    "objection_handling": {
+      "headline": "Common hesitations, addressed directly",
+      "items": [
+        {
+          "objection": "We've tried automation before. It broke and we had to maintain it ourselves.",
+          "response": "That's the most common reason people are skeptical — and understandably so. Our systems are built with error handling, monitoring, and documentation from the start. We also offer maintenance retainers for teams that don't want to own the system alone. Ask us about this on the call."
+        },
+        {
+          "objection": "Our workflows are too custom / complex.",
+          "response": "Custom is what we do. We don't start from templates. We start from your process, your tools, your edge cases. The first step is always documentation — we don't propose a solution until we understand the real workflow."
+        },
+        {
+          "objection": "We're not sure what to automate first.",
+          "response": "That's exactly what the diagnostic call is for. If you're uncertain, book the call and describe the part of your operation that feels most manual or most fragile. We'll help you prioritize from there. Alternatively, the process audit engagement is specifically designed for this situation."
+        },
+        {
+          "objection": "We don't have budget right now.",
+          "response": "Understood. The diagnostic call costs nothing. The summary we send after will be useful regardless. When you're ready to move, the ROI framing from that conversation will help you make the internal case."
+        }
+      ]
+    },
+    "terminal_cta": {
+      "headline": "The workflow isn't going to fix itself.",
+      "subheadline": "Every week it runs manually is a week of compounded cost. The diagnostic is free. The conversation is useful regardless of what you decide.",
+      "primary_cta": "Book the 30-Minute Diagnostic",
+      "primary_link": "#calendar"
+    }
+  }
+}

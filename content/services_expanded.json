@@ -1,0 +1,267 @@
+{
+  "services": [
+    {
+      "id": "custom-automation",
+      "title": "Custom Automation",
+      "accent_color": "cyan",
+      "icon": "Terminal",
+      "tagline": "Eliminate high-friction manual tasks. We integrate your tools into pipelines that run without supervision.",
+      "who_its_for": "Teams where someone is regularly copying data between tools, running the same checklist manually, or doing work that follows a predictable pattern — every time.",
+      "what_you_get": {
+        "summary": "A custom-built automation pipeline tailored to your specific tools, data model, and business logic. Not a template. Not a Zapier workflow with a 5-step limit.",
+        "deliverables": [
+          "Scoped automation architecture document before any code is written",
+          "Custom webhook handlers, API integrations, and scheduled jobs",
+          "Error handling and failure alerting — the system tells you when something breaks",
+          "Handoff documentation so your team understands what was built and can operate it",
+          "30-day post-launch monitoring and tuning window"
+        ]
+      },
+      "what_is_not_included": [
+        "Off-the-shelf no-code tools dressed up as custom work",
+        "Automations without error handling or monitoring",
+        "Anything we build that we don't document"
+      ],
+      "common_use_cases": [
+        "Client onboarding pipelines across CRM, PM, and billing tools",
+        "Data sync between disconnected SaaS platforms",
+        "Scheduled reporting jobs pulling from multiple sources",
+        "Webhook-driven workflows triggered by form submissions, payments, or contract signatures",
+        "Internal tooling: dashboards, admin panels, operational views"
+      ],
+      "objection_preemption": {
+        "objection": "We tried automation before and it broke after two weeks.",
+        "response": "Most automation breaks because it's built brittle: no error handling, no monitoring, no documentation. We build with all three. When something changes in an upstream API, we get the alert — not you, six days later."
+      },
+      "success_indicators": [
+        "The process runs without a human triggering it",
+        "When something fails, you know within minutes — not after a client complains",
+        "Your team can explain what the automation does and how to override it",
+        "The system is still running and maintained 12 months after launch"
+      ],
+      "process": [
+        { "step": "01", "name": "Audit", "detail": "We document the current manual process end-to-end before proposing a solution" },
+        { "step": "02", "name": "Scope", "detail": "We define exactly what's in and out, what triggers the automation, and what it does" },
+        { "step": "03", "name": "Build", "detail": "Custom implementation with error handling, logging, and monitoring from the start" },
+        { "step": "04", "name": "Validate", "detail": "Test against real data, confirm edge cases are handled, train your team on the system" },
+        { "step": "05", "name": "Monitor", "detail": "30-day active monitoring post-launch; tuning based on real-world behavior" }
+      ],
+      "engagement_model": "Project-based with defined scope. Maintenance retainers available. We don't build things and disappear.",
+      "cta": {
+        "primary": "Map your automation opportunity",
+        "calibrated_question": "What's the one manual process that, if it broke tomorrow, would cause your team the most pain?",
+        "link": "/contact"
+      }
+    },
+    {
+      "id": "ai-integration",
+      "title": "Generative AI Workflows",
+      "accent_color": "blue",
+      "icon": "Cpu",
+      "tagline": "AI deployed where it earns its place — not everywhere, not nowhere. Classification, extraction, routing, decision support.",
+      "who_its_for": "Operators dealing with unstructured inputs (emails, documents, forms, support tickets) that require judgment to process — and who are currently paying a human to make those judgment calls every time.",
+      "what_you_get": {
+        "summary": "Structured AI integrations that process unstructured inputs, extract structured outputs, and feed them into your existing workflows. Not chatbots. Not demo-ware. Production systems with typed inputs, typed outputs, and audit trails.",
+        "deliverables": [
+          "Structured LLM integration with defined input/output schemas — no raw prompt exposure",
+          "Confidence scoring on AI outputs with defined thresholds for human review routing",
+          "Human-in-the-loop checkpoints at the points you specify",
+          "Full audit logging: every AI decision recorded with inputs and outputs",
+          "Fallback and error handling — the system degrades gracefully, not catastrophically"
+        ]
+      },
+      "what_is_not_included": [
+        "General-purpose chatbots with no defined scope",
+        "Unguarded autonomous agents without human oversight paths",
+        "AI features bolted onto workflows without testing for edge cases"
+      ],
+      "common_use_cases": [
+        "Document extraction: pulling structured data from PDFs, emails, and forms",
+        "Ticket and request classification: categorizing inbound by type, urgency, and routing",
+        "Automated email triage and response drafting for high-volume inboxes",
+        "Agentic workflows: multi-step task execution with tool use and guardrails",
+        "Data structuring: converting unstructured notes, transcripts, or records into queryable formats"
+      ],
+      "objection_preemption": {
+        "objection": "AI makes things up. I can't trust it with my operations.",
+        "response": "You're right to be skeptical of unguarded AI. We address this structurally: typed output schemas constrain what the AI can return, confidence scoring flags low-certainty outputs before they touch downstream systems, and every decision is logged. AI handles the predictable patterns; humans handle the exceptions."
+      },
+      "success_indicators": [
+        "AI outputs are consistent, typed, and auditable — not free-form text",
+        "Low-confidence results route to human review automatically",
+        "Your team spends time on the exceptions, not the volume",
+        "You can trace any AI decision back to the exact input that produced it"
+      ],
+      "process": [
+        { "step": "01", "name": "Use Case Validation", "detail": "Evaluate whether AI is the right tool — we don't recommend it where deterministic logic works" },
+        { "step": "02", "name": "Schema Design", "detail": "Define exactly what structured output you need and what inputs the system will receive" },
+        { "step": "03", "name": "Pipeline Architecture", "detail": "Build the integration with confidence scoring, routing logic, and human review paths" },
+        { "step": "04", "name": "Calibration", "detail": "Test against real historical data to tune confidence thresholds and edge case handling" },
+        { "step": "05", "name": "Monitor & Iterate", "detail": "Track output quality over time; surface systematic errors for prompt or logic refinement" }
+      ],
+      "engagement_model": "Project-based. Ongoing optimization retainers available for high-volume or evolving AI workflows.",
+      "cta": {
+        "primary": "Identify your AI integration opportunity",
+        "calibrated_question": "What unstructured inputs are consuming the most human judgment time in your operation right now?",
+        "link": "/contact"
+      }
+    },
+    {
+      "id": "process-optimization",
+      "title": "Process Optimization & Audit",
+      "accent_color": "emerald",
+      "icon": "Activity",
+      "tagline": "Before we build anything, we find the actual problem. Not every bottleneck needs code — some need redesign.",
+      "who_its_for": "Operators who know something is inefficient but can't identify exactly where the waste lives, or who want an outside perspective on which automations would deliver the most leverage.",
+      "what_you_get": {
+        "summary": "A structured workflow audit that maps your current processes, identifies friction points and leverage opportunities, and produces a prioritized automation roadmap — with ROI estimates for each recommendation.",
+        "deliverables": [
+          "Documented as-is workflow maps for the 2–4 processes in scope",
+          "Friction analysis: where time is lost, where errors occur, where handoffs break",
+          "Prioritized recommendation list: automation candidates ranked by impact vs. implementation effort",
+          "ROI estimate per recommendation: time saved, error rate reduction, and cost basis",
+          "Buildable specification for top-priority automation (ready to implement)"
+        ]
+      },
+      "what_is_not_included": [
+        "Generic process improvement frameworks not tied to your actual tools",
+        "Recommendations without implementation paths",
+        "Theory without numbers"
+      ],
+      "common_use_cases": [
+        "Pre-automation audit: understand the landscape before committing to a build",
+        "Efficiency review: identify where team hours are going and what percentage is automatable",
+        "Post-growth assessment: processes built for 5 clients that now serve 50",
+        "Tool consolidation review: too many SaaS tools, unclear which ones are earning their seat"
+      ],
+      "objection_preemption": {
+        "objection": "Our situation is too unique / complex to audit from the outside.",
+        "response": "Every team says this. Most processes are more common than they feel from inside them. We've seen the same intake-to-delivery pattern across dozens of different industries. Fresh eyes find what internal teams miss — not because they're smarter, but because they're not too close to it."
+      },
+      "success_indicators": [
+        "You have a clear map of where time actually goes in your top 3 processes",
+        "You know which automation would give you the most leverage for the least risk",
+        "The specification is ready to build — not just a list of ideas",
+        "ROI estimates are grounded in your real numbers, not industry benchmarks"
+      ],
+      "process": [
+        { "step": "01", "name": "Scoping Call", "detail": "Define which processes to audit and what data is available" },
+        { "step": "02", "name": "Process Interviews", "detail": "Walk through each process with the people who actually run it — not just the manager's version" },
+        { "step": "03", "name": "Map & Analyze", "detail": "Document as-is workflows, identify friction points, quantify time and error costs" },
+        { "step": "04", "name": "Prioritize", "detail": "Rank automation opportunities by impact/effort; build the case for top candidates" },
+        { "step": "05", "name": "Specification Handoff", "detail": "Deliver documented recommendations with buildable specs for priority items" }
+      ],
+      "engagement_model": "Fixed-scope engagement (typically 1–2 weeks). Findings delivered as a written report with actionable specifications. Optional: continue to build phase.",
+      "cta": {
+        "primary": "Start with an audit",
+        "calibrated_question": "Which process, if you're honest, has been broken since you scaled past where it was designed for?",
+        "link": "/contact"
+      }
+    },
+    {
+      "id": "secure-operations",
+      "title": "Secure Operations & Compliance Alignment",
+      "accent_color": "purple",
+      "icon": "ShieldCheck",
+      "tagline": "Security isn't added at the end. We build it into the architecture from the first line.",
+      "who_its_for": "Businesses handling sensitive data — customer records, financial data, health information, or proprietary IP — who need automation that won't create compliance exposure or security liability.",
+      "what_you_get": {
+        "summary": "Every system we build includes security architecture as a first-class concern: least-privilege access models, encrypted secrets management, immutable audit logging, and alignment with relevant compliance frameworks (SOC2, HIPAA, GDPR) from the start.",
+        "deliverables": [
+          "Least-privilege access design: each component accesses only what it requires",
+          "Secrets management: credentials never in plaintext, never in code",
+          "Audit logging: every action logged with actor, timestamp, and payload",
+          "Data handling documentation: what touches what, where it goes, how long it's retained",
+          "Compliance alignment notes: how the implementation maps to relevant frameworks",
+          "Security review at handoff: walkthrough of controls before launch"
+        ]
+      },
+      "what_is_not_included": [
+        "Formal SOC2 certification or audit (we align to the framework; certification is a separate process)",
+        "Penetration testing or red team exercises",
+        "Legal compliance advice — consult your counsel for regulatory decisions"
+      ],
+      "common_use_cases": [
+        "Healthcare-adjacent workflows requiring HIPAA-aligned data handling",
+        "Financial data pipelines where audit trails are non-negotiable",
+        "Customer data integrations requiring GDPR-compliant processing",
+        "Internal tool builds where access controls need to match team permissions",
+        "Third-party vendor integrations where you need to know exactly what data is shared"
+      ],
+      "objection_preemption": {
+        "objection": "If we automate sensitive data processing, we increase our risk surface.",
+        "response": "Manual processes have risk surfaces too — they're just harder to audit. A human copying data between systems leaves no log. An automated pipeline with proper access controls, encrypted credentials, and immutable logging is often more auditable — and more defensible — than the manual alternative."
+      },
+      "success_indicators": [
+        "No credentials stored in plaintext or in code repositories",
+        "Every automated action is logged with enough context to answer 'what happened and why?'",
+        "Access is restricted to exactly what each component requires — nothing more",
+        "You can produce an access and data flow map if an auditor asks for one"
+      ],
+      "process": [
+        { "step": "01", "name": "Data Classification", "detail": "Map what data types are in scope and what handling requirements apply" },
+        { "step": "02", "name": "Access Design", "detail": "Define least-privilege access model for every component before build begins" },
+        { "step": "03", "name": "Secrets Architecture", "detail": "Implement credential management aligned to environment (vault, environment secrets, managed secret store)" },
+        { "step": "04", "name": "Logging Implementation", "detail": "Immutable audit trail for every automated action with defined retention policy" },
+        { "step": "05", "name": "Compliance Mapping", "detail": "Document how implementation maps to relevant framework controls; flag gaps for remediation" }
+      ],
+      "engagement_model": "Security is included in every build — not an add-on. For dedicated security reviews of existing systems, fixed-scope engagement available.",
+      "cta": {
+        "primary": "Review your automation security posture",
+        "calibrated_question": "If an auditor asked you today what automated systems touch your customer data — would you have a clear answer?",
+        "link": "/contact"
+      }
+    },
+    {
+      "id": "training-support",
+      "title": "Training, Documentation & Ongoing Support",
+      "accent_color": "amber",
+      "icon": "BookOpen",
+      "tagline": "Automation that your team can operate, override, and trust. Not a black box they're afraid to touch.",
+      "who_its_for": "Teams that have been burned by systems built by contractors who disappeared — and who need automation that survives turnover, questions, and change.",
+      "what_you_get": {
+        "summary": "Every system we build ships with documentation and team training. For ongoing support, we offer retainer agreements that provide monitoring, incident response, and iterative improvement.",
+        "deliverables": [
+          "System documentation: what it does, what triggers it, what it connects to, how to override it",
+          "Runbook: step-by-step guide for common issues and maintenance tasks",
+          "Team walkthrough: live session to explain the system to the people who will operate it",
+          "Monitoring handoff: where to look when something seems off",
+          "Retainer options: ongoing monitoring, monthly maintenance, and iteration cycles"
+        ]
+      },
+      "what_is_not_included": [
+        "24/7 SLA support without a retainer agreement",
+        "Changes to scope beyond what was built"
+      ],
+      "common_use_cases": [
+        "Post-build team enablement for newly deployed automation",
+        "Ongoing retainer for maintained automation with quarterly iteration cycles",
+        "Documentation audit for existing automations that have no documentation",
+        "Training for team members who inherited systems they don't understand"
+      ],
+      "objection_preemption": {
+        "objection": "We've had vendors build things and then we couldn't maintain them when they left.",
+        "response": "That's the most common reason automation fails — not the technology, but the knowledge gap. We document as we build, not after. Every handoff includes a live walkthrough. And if you want continued support, retainer options keep us in the loop."
+      },
+      "success_indicators": [
+        "A team member who wasn't involved in the build can explain how it works",
+        "When something behaves unexpectedly, the team knows where to look",
+        "The system runs reliably 6 months after handoff without contacting us",
+        "When you need a change, it can be scoped and implemented without starting from zero"
+      ],
+      "process": [
+        { "step": "01", "name": "Documentation", "detail": "Written system docs produced during build, not after — includes architecture, triggers, integrations, override procedures" },
+        { "step": "02", "name": "Runbook", "detail": "Operational guide for common tasks: how to pause the automation, how to reprocess a failed item, where the logs are" },
+        { "step": "03", "name": "Team Walkthrough", "detail": "Live session with the team that will operate the system — questions welcomed and documented" },
+        { "step": "04", "name": "Monitoring Handoff", "detail": "Where to watch, what alerts to pay attention to, what to do when they fire" },
+        { "step": "05", "name": "Retainer (Optional)", "detail": "Ongoing relationship for monitoring, incident response, and quarterly iteration cycles" }
+      ],
+      "engagement_model": "Documentation and training included in all project engagements. Retainer pricing based on system complexity and support level required.",
+      "cta": {
+        "primary": "Discuss support options",
+        "calibrated_question": "How confident is your team that they could operate and troubleshoot your current automation if the person who built it wasn't available?",
+        "link": "/contact"
+      }
+    }
+  ]
+}
